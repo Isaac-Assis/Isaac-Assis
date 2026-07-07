@@ -12,8 +12,8 @@ Sempre em busca de novos desafios e aprendizados.
 ---
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Isaac-Assis&theme=dracula&show_icons=true&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Isaac-Assis&layout=compact&theme=dracula&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Isaac-Assis&show_icons=true&theme=dracula"/>
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Isaac-Assis&layout=compact&theme=dracula"/>
 </div>
 
 ---
