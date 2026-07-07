@@ -1,17 +1,31 @@
-# 👋 Olá! Eu sou Isaac
+<h1 align="center">Olá! 👋 Eu sou o Isaac</h1>
 
-💻 Estudante de Engenharia da Computação na UFRB.
+<h3 align="center">
+💻 Estudante de Engenharia da Computação | UFRB
+</h3>
 
-Sou apaixonado por tecnologia, desenvolvimento de software, automação e sistemas embarcados. Estou sempre buscando aprender novas tecnologias e desenvolver soluções que unam hardware e software.
+<p align="center">
+Apaixonado por tecnologia, desenvolvimento de software, automação e sistemas embarcados.
+Sempre em busca de novos desafios e aprendizados.
+</p>
 
 ---
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Isaac-Assis&theme=dracula&show_icons=true&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Isaac-Assis&layout=compact&theme=dracula&hide_border=true"/>
+</div>
+
+---
+
+
 
 ## 🚀 Sobre mim
 
 - 💻 Estudante de Engenharia da Computação | UFRB
 - 💼 Membro da Recode Jr.
-- 🤖 Entusiasta de Sistemas Embarcados e Automação
 - 🌐 Desenvolvedor Web
+- 🤖 Entusiasta de Sistemas Embarcados e Automação
 - 🌎 Inglês Intermediário
 - 📚 Aprendizado contínuo
 
@@ -20,62 +34,89 @@ Sou apaixonado por tecnologia, desenvolvimento de software, automação e sistem
 ## 🛠️ Tecnologias
 
 <div align="left">
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,c,cpp,git,github,vscode" />
-
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="35"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="35"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="35"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="35"/>
+<img width="12"/>
+<img src="https://cdn.simpleicons.org/arduino/00979D" height="35"/>
 </div>
-
-### Também possuo conhecimentos em
-
-- Arduino
-- Arduino IDE
-- Eletrônica Básica
-- Lógica de Programação
-- Automação
-- Pacote Office
 
 ---
 
 ## 🚀 Projeto em Destaque
 
-### Pasteurizador Automático com Arduino
+### 🤖 Pasteurizador Automático com Arduino
 
-Sistema desenvolvido para automatizar o controle de temperatura utilizando Arduino, sensores térmicos e programação em C/C++.
+Sistema embarcado desenvolvido para automatizar o controle de temperatura utilizando Arduino, sensores térmicos e programação em C/C++.
 
-**Tecnologias utilizadas**
+**Tecnologias utilizadas:**
 - Arduino
 - C/C++
-- Sensores de Temperatura
-- Automação
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
 - Sistemas Embarcados
+- Automação
+- Eletrônica
 
 ---
 
-## 📜 Certificações
+## 📜 Cursos e Certificações
 
 - 🎓 Ciência da Computação de Harvard no Brasil (70h)
 - 🤖 Introdução à Programação e Eletrônica utilizando Arduino
 - 📖 IV Congresso de Ensino, Pesquisa e Extensão – IF Baiano
 - 🌱 Semana Mundial do Meio Ambiente
 - ♻️ NUGEA em Ação: Compostagem como Ferramenta de Educação Ambiental
-- 🌱 Cacau com Alta Produtividade
+- 🌿 Cacau com Alta Produtividade
+- 📚 Recomposição e Aprimoramento de Aprendizagens
 
 ---
 
 ## 🎯 Objetivo
 
-Construir soluções tecnológicas que gerem impacto por meio da programação, automação e inovação, evoluindo continuamente como desenvolvedor e futuro engenheiro da computação.
+Desenvolver soluções tecnológicas que integrem software e hardware, contribuindo para projetos inovadores e evoluindo continuamente como profissional da área de tecnologia.
 
 ---
 
 ## 📫 Contato
 
-📧 **isaacassis012@gmail.com**
+<div align="left">
+
+<a href="mailto:isaacassis012@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/isaac-assis-62a496312/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/isaac_assis02/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-> *"It's not who I am underneath, but what I do that defines me."* 🦇
+> 🦇 *"Não é quem eu sou por dentro, mas o que eu faço que me define."*
 
 </div>
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
